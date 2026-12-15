@@ -1,0 +1,5 @@
+item_id,item_name,category,quantity,minimum_quantity
+KB-001,USB Keyboard,Keyboard,12,5
+MS-001,Wireless Mouse,Mouse,3,5
+MN-001,24-inch Monitor,Monitor,2,2
+HD-001,USB-C Hub,Adapter,8,3
