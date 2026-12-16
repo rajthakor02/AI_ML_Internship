@@ -1,0 +1,29 @@
+Category,Item,Count,Details
+Summary,Total Lines,30,
+Summary,Valid Requests,27,
+Summary,Broken Lines,3,
+Status Code,200,12,
+Status Code,301,1,
+Status Code,401,12,
+Status Code,404,1,
+Status Code,500,1,
+Top IP,192.168.1.50,6,Rank 1
+Top IP,10.0.0.20,5,Rank 2
+Top IP,10.0.0.1,4,Rank 3
+Top IP,10.0.0.2,2,Rank 4
+Top IP,10.0.0.3,2,Rank 5
+Top IP,10.0.0.4,1,Rank 6
+Top IP,10.0.0.5,1,Rank 7
+Top IP,10.0.0.6,1,Rank 8
+Top IP,10.0.0.7,1,Rank 9
+Top IP,10.0.0.8,1,Rank 10
+Most Requested Page,/login,12,Rank 1
+Most Requested Page,/index.html,6,Rank 2
+Most Requested Page,/products,3,Rank 3
+Most Requested Page,/about,1,Rank 4
+Most Requested Page,/missing-page,1,Rank 5
+Most Requested Page,/contact,1,Rank 6
+Most Requested Page,/pricing,1,Rank 7
+Most Requested Page,/api/data,1,Rank 8
+Most Requested Page,/dashboard,1,Rank 9
+Flagged IP,192.168.1.50,6,First flagged at 16/Dec/2026:10:02:40 +0530 (window start 16/Dec/2026:10:02:00 +0530)
